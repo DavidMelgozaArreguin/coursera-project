@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="David is a web developer building accessible, responsive websites with HTML, CSS, and JavaScript. Explore projects, skills, and contact information.">
+    <title>David - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+        <h1>David - Web Developer</h1>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul id="main-menu">
+                <li><a href="#about-me">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="about-me">
+            <h2>About Me</h2>
+            <p class="highlight">I am a developer who enjoys building accessible websites and learning new technologies. I am currently developing my skills in HTML, CSS, JavaScript, and modern web development practices.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-filters" role="group" aria-label="Filter projects">
+                <button type="button" class="filter-button active" data-category="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-button" data-category="web" aria-pressed="false">Web</button>
+                <button type="button" class="filter-button" data-category="javascript" aria-pressed="false">JavaScript</button>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card" data-category="web">
+                    <h3>Project One</h3>
+                    <figure>
+                        <img class="project-image" src="https://via.placeholder.com/600x400" alt="Placeholder showing the layout of Project One, a responsive web application">
+                        <figcaption>Project One - responsive web application</figcaption>
+                    </figure>
+                    <p>Describe this project, the technologies used, and the problem it solves.</p>
+                </article>
+
+                <article class="project-card" data-category="javascript">
+                    <h3>Project Two</h3>
+                    <figure>
+                        <img class="project-image" src="https://via.placeholder.com/600x400" alt="Placeholder showing the layout of Project Two, an interactive website">
+                        <figcaption>Project Two - interactive website</figcaption>
+                    </figure>
+                    <p>Describe this project, the technologies used, and the problem it solves.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Git and GitHub</li>
+                <li>Responsive Web Design</li>
+                <li>Accessibility</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form" action="#" method="post" novalidate>
+                <div>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" aria-describedby="name-error" required>
+                    <span class="form-error" id="name-error" aria-live="polite"></span>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" aria-describedby="email-error" required>
+                    <span class="form-error" id="email-error" aria-live="polite"></span>
+                </div>
+
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+                    <span class="form-error" id="message-error" aria-live="polite"></span>
+                </div>
+
+                <button type="submit">Send Message</button>
+                <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded project image" hidden>
+        <button type="button" class="lightbox-close" aria-label="Close image">&times;</button>
+        <img class="lightbox-image" src="" alt="">
+    </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 David. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        console.log(sayHello("World"));
+    </script>
+</body>
+</html>
